@@ -1,57 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Personality Quiz</title>
-    <link rel="icon" type="image/x-icon" href="/img/ideas.png">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
-    <link rel="stylesheet" href ="./css/style.css">
+  <meta charset="UTF-8">
+  <title>Music Genre Personality Quiz</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .selected { background-color: #007bff!important; color: #fff!important; }
+  </style>
 </head>
-<body>
-    <h1 class="text-center mt-4">YOUR QUIZ TITLE HERE</h1>
-    
-    <!-- Start quiz element -->
-    <div class="container d-flex justify-content-center" id="question-1">
-      <div class="card my-4 p-4 question-block" style="width: 75%;">
-        <h4 class="mb-3">YOUR QUIZ QUESTION HERE</h4>
-        <div class="row g-2">
-          <div class="col-6">
-            <button class="btn btn-outline-primary w-100 answer-btn" data-answer="A">ANSWER CHOICE A</button>
-          </div>
-          <div class="col-6">
-            <button class="btn btn-outline-primary w-100 answer-btn" data-answer="B">ANSWER CHOICE B</button>
-          </div>
-          <div class="col-6">
-            <button class="btn btn-outline-primary w-100 answer-btn" data-answer="C">ANSWER CHOICE C</button>
-          </div>
-          <div class="col-6">
-            <button class="btn btn-outline-primary w-100 answer-btn" data-answer="D">ANSWER CHOICE D</button>
-          </div>
-        </div>
-      </div>
+<body class="bg-light">
+  <div class="container my-5">
+    <h2 class="mb-4">Which Music Genre Are You?</h2>
+
+    <!-- Q1 -->
+    <div class="mb-4 question-block" data-q="1">
+      <strong>1. What's the best way to listen to music?</strong><br>
+      <button class="btn btn-outline-primary answer-btn me-2 my-1" data-score="rock">Live at a concert</button>
+      <button class="btn btn-outline-primary answer-btn me-2 my-1" data-score="pop">Alone through headphones</button>
+      <button class="btn btn-outline-primary answer-btn me-2 my-1" data-score="hiphop">In the car</button>
+      <button class="btn btn-outline-primary answer-btn me-2 my-1" data-score="country">From a record player</button>
     </div>
-
-    
-    
-    <!-- End quiz element -->
-
-    <!-- Add more quiz elements here -->
-
-
-
-    <div class="container d-flex justify-content-center">
-      <button id="show-result" class="btn btn-success my-4">Show Results</button>
-    </div>    
-    <!-- Output the result here -->
-    <div class="container d-flex justify-content-center">
-      <div id="result-container" class="card p-4 mb-4" style="width: 75%; display: none;">
-        <h3>Your Result:</h3>
-        <p id="result-text"></p>
-      </div>
+    <!-- Q2 -->
+    <div class="mb-4 question-block" data-q="2">
+      <strong>2. What should music make you feel?</strong><br>
+      <button class="btn btn-outline-primary answer-btn me-2 my-1" data-score="pop">Happiness and joy</button>
+      <button class="btn btn-outline-primary answer-btn me-2 my-1" data-score="country">Calmness and relaxation</button>
+      <button class="btn btn-outline-primary answer-btn me-2 my-1" data-score="rock">Energy!</button>
+      <button class="btn btn-outline-primary answer-btn me-2 my-1" data-score="hiphop">Comfort to my sadness</button>
     </div>
-    
-    <!-- Connect to your script file here -->
-     <script src = "./js/script.js"></script>
-</body>
-</html>
